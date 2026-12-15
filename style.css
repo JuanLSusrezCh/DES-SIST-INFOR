@@ -1,0 +1,140 @@
+/* ============================================
+   ACTIVIDAD 6 - UI KIT + LAYOUT RESPONSIVE
+   Sistema de Rescate y Adopcion - Refugio Manta
+   ============================================ */
+
+/* 1. VARIABLES - Act. 5 */
+:root{
+  --primario:#1B7A6B;
+  --secundario:#F2A541;
+  --exito:#2E9E5B;
+  --error:#D64545;
+  --advertencia:#E8A020;
+  --fondo:#F4F6F5;
+  --texto:#222222;
+  --blanco:#FFFFFF;
+  --borde:#DDDDDD;
+  --radio:12px;
+  --sombra:0 4px 12px rgba(0,0,0,.08);
+}
+
+/* 2. REGLA GENERAL */
+*{ box-sizing:border-box; margin:0; padding:0; }
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--fondo);
+  color:var(--texto);
+  line-height:1.5;
+}
+a{ color:var(--primario); }
+img{ max-width:100%; }
+
+/* 3. HEADER + NAV - Flexbox */
+.site-header{
+  background:var(--primario);
+  color:var(--blanco);
+  padding:1rem;
+}
+.header-inner{
+  max-width:1100px; margin:0 auto;
+  display:flex; justify-content:space-between; align-items:center; gap:1rem;
+}
+.site-header h1{ font-size:1.4rem; }
+.site-header p{ font-size:.9rem; opacity:.9; }
+.main-nav ul{
+  list-style:none;
+  display:flex; gap:.5rem;
+}
+.main-nav a{
+  color:var(--blanco); text-decoration:none;
+  padding:.5rem .9rem; border-radius:8px; font-weight:bold;
+}
+.main-nav a:hover, .main-nav a.activo{ background:var(--secundario); color:#222; }
+.main-nav a:focus-visible{ outline:3px solid var(--secundario); outline-offset:2px; }
+
+/* 4. LAYOUT GENERAL */
+.container{ max-width:1100px; margin:0 auto; padding:1rem; }
+.card{
+  background:var(--blanco); border:1px solid var(--borde);
+  border-radius:var(--radio); box-shadow:var(--sombra);
+  padding:1.2rem; margin-bottom:1rem;
+}
+.card h2, .card h3{ color:var(--primario); margin-bottom:.5rem; }
+
+/* 5. DASHBOARD - Grid */
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:1rem; margin:1rem 0;
+}
+.stat{ text-align:center; }
+.stat strong{ font-size:2rem; display:block; color:var(--primario); }
+.casos-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1rem;
+}
+
+/* 6. BOTONES - UI Kit */
+.btn{
+  display:inline-block; border:none; cursor:pointer;
+  padding:.65rem 1.2rem; border-radius:8px;
+  font-weight:bold; text-decoration:none; text-align:center;
+}
+.btn-primario{ background:var(--primario); color:var(--blanco); }
+.btn-secundario{ background:var(--secundario); color:#222; }
+.btn-peligro{ background:var(--error); color:var(--blanco); }
+.btn:hover{ opacity:.9; }
+.btn:focus-visible{ outline:3px solid var(--secundario); outline-offset:2px; }
+
+/* 7. FORMULARIO - UI Kit */
+.formulario{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.campo{ display:flex; flex-direction:column; gap:.3rem; }
+.campo-completo{ grid-column:1 / -1; }
+label{ font-weight:bold; }
+input, select, textarea{
+  width:100%; padding:.65rem;
+  border:1px solid var(--borde); border-radius:8px;
+  font-family:inherit; font-size:1rem;
+}
+input:focus, select:focus, textarea:focus{
+  outline:none; border-color:var(--primario);
+  box-shadow:0 0 0 3px rgba(27,122,107,.2);
+}
+.radios{ display:flex; gap:1rem; flex-wrap:wrap; }
+.radios label{ font-weight:normal; display:flex; gap:.4rem; align-items:center; }
+.radios input{ width:auto; }
+
+/* 8. TABLA + BADGES - UI Kit */
+.tabla-responsive{ overflow-x:auto; }
+table{ width:100%; border-collapse:collapse; background:var(--blanco); }
+th, td{ padding:.75rem; border-bottom:1px solid var(--borde); text-align:left; }
+th{ background:var(--primario); color:var(--blanco); }
+.badge{
+  display:inline-block; padding:.25rem .6rem;
+  border-radius:20px; font-size:.85rem; font-weight:bold; color:var(--blanco);
+}
+.badge-alta{ background:var(--error); }
+.badge-media{ background:var(--advertencia); color:#222; }
+.badge-baja{ background:var(--exito); }
+.badge-listo{ background:var(--exito); }
+.badge-tratamiento{ background:var(--advertencia); color:#222; }
+.alerta{ padding:.8rem; border-radius:8px; margin-bottom:1rem; }
+.alerta-exito{ background:#DFF2E4; border:1px solid var(--exito); }
+
+footer{
+  text-align:center; padding:1.5rem;
+  background:var(--primario); color:var(--blanco); margin-top:1rem;
+}
+
+/* 9. MEDIA QUERIES - Act. 6 (3 pts) */
+@media (max-width:768px){
+  .header-inner{ flex-direction:column; text-align:center; }
+  .main-nav ul{ flex-direction:column; width:100%; }
+  .main-nav a{ display:block; width:100%; }
+  .stats-grid, .casos-grid{ grid-template-columns:1fr; }
+  .formulario{ grid-template-columns:1fr; }
+  .campo-completo{ grid-column:1; }
+  .btn{ width:100%; }
+  table{ min-width:520px; }
+}

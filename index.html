@@ -4,49 +4,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sistema de Rescate y Adopción</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-<h1>Sistema de Rescate y Adopción Animal</h1>
-<p>Refugio Manta - Manabí</p>
-<nav>
-<ul>
-<li><a href="index.html">Inicio</a></li>
-<li><a href="reportar.html">Reportar Rescate</a></li>
-<li><a href="rescates.html">Rescates Registrados</a></li>
-</ul>
-</nav>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <h1>Sistema de Rescate y Adopción Animal</h1>
+      <p>Refugio Manta - Manabí</p>
+    </div>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a class="activo" href="index.html">Inicio</a></li>
+        <li><a href="reportar.html">Reportar Rescate</a></li>
+        <li><a href="rescates.html">Rescates Registrados</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-<main>
-<section>
-<h2>Bienvenido al Sistema</h2>
-<article>
-<h3>Resumen del Refugio</h3>
-<p>Este sistema permite registrar, gestionar y dar seguimiento a los animales rescatados en Manta, para facilitar su recuperación y posterior adopción responsable.</p>
-<ul>
-<li>Animales rescatados: 4</li>
-<li>En recuperación: 2</li>
-<li>Listos para adopción: 1</li>
-<li>Adoptados: 1</li>
-</ul>
-</article>
-<article>
-<h3>¿Qué puedes hacer aquí?</h3>
-<p>Desde el menú puedes reportar un nuevo rescate o ver el listado de casos registrados.</p>
-<p><a href="reportar.html">Reportar un rescate ahora</a> | <a href="rescates.html">Ver rescates registrados</a></p>
-</article>
-</section>
-<section>
-<h2>Últimos Casos</h2>
-<article>
-<h3>Caso 002 - Michi</h3>
-<p>Gata encontrada en el centro de Manta. Ya está lista para adopción.</p>
-</article>
-</section>
+
+<main class="container">
+  <section class="card">
+    <h2>Bienvenido al Sistema</h2>
+    <p>Este sistema permite registrar, gestionar y dar seguimiento a los animales rescatados en Manta, para facilitar su recuperación y posterior adopción responsable.</p>
+  </section>
+
+  <section class="card">
+    <h2>Resumen del Refugio</h2>
+    <div class="stats-grid">
+      <div class="card stat"><strong>4</strong><span>Animales rescatados</span></div>
+      <div class="card stat"><strong>2</strong><span>En recuperación</span></div>
+      <div class="card stat"><strong>1</strong><span>Listo para adopción</span></div>
+      <div class="card stat"><strong>1</strong><span>Adoptado</span></div>
+    </div>
+    <a class="btn btn-primario" href="reportar.html">Reportar un rescate ahora</a>
+    <a class="btn btn-secundario" href="rescates.html">Ver rescates registrados</a>
+  </section>
+
+  <section>
+    <h2>Últimos Casos</h2>
+    <div class="casos-grid">
+      <article class="card"><h3>Caso 002 - Michi</h3><p>Gata encontrada en el centro de Manta.</p><span class="badge badge-listo">Lista para adopción</span></article>
+      <article class="card"><h3>Caso 003 - Max</h3><p>Perro en recuperación.</p><span class="badge badge-tratamiento">En tratamiento</span></article>
+      <article class="card"><h3>Caso 004 - Kiwi</h3><p>Ave en observación.</p><span class="badge badge-media">Media</span></article>
+    </div>
+  </section>
 </main>
-<footer>
-<p>Contacto: rescate@manta.ec | Teléfono: 0987654321</p>
-<p>&copy; 2026 Sistema de Rescate y Adopción - Universidad Técnica de Manabí</p>
-</footer>
+<footer><p>Contacto: rescate@manta.ec | Teléfono: 0987654321</p><p>&copy; 2026 Sistema de Rescate y Adopción - Universidad Técnica de Manabí</p></footer>
 </body>
 </html>

@@ -4,94 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rescates Registrados</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-<h1>Rescates Registrados</h1>
-<nav>
-<ul>
-<li><a href="index.html">Inicio</a></li>
-<li><a href="reportar.html">Reportar Rescate</a></li>
-<li><a href="rescates.html">Rescates Registrados</a></li>
-</ul>
-</nav>
+<header class="site-header">
+  <div class="header-inner">
+    <div><h1>Sistema de Rescate y Adopción Animal</h1><p>Refugio Manta - Manabí</p></div>
+    <nav class="main-nav"><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="reportar.html">Reportar Rescate</a></li>
+      <li><a class="activo" href="rescates.html">Rescates Registrados</a></li>
+    </ul></nav>
+  </div>
 </header>
-<main>
-<section>
-<h2>Listado de Casos Registrados</h2>
-<article>
-<h3>Casos en el sistema</h3>
-<p>A continuación se muestran los casos registrados en el refugio, organizados en una tabla para facilitar su consulta.</p>
-<table>
-<thead>
-<tr>
-<th>ID</th>
-<th>Nombre</th>
-<th>Categoría</th>
-<th>Urgencia</th>
-<th>Fecha de Rescate</th>
-<th>Estado</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>001</td>
-<td>Firulais</td>
-<td>Perros</td>
-<td>Alta</td>
-<td>2026-10-20</td>
-<td>En tratamiento</td>
-</tr>
-<tr>
-<td>002</td>
-<td>Michi</td>
-<td>Gatos</td>
-<td>Media</td>
-<td>2026-10-22</td>
-<td>Listo para adopción</td>
-</tr>
-<tr>
-<td>003</td>
-<td>Loro</td>
-<td>Fauna Silvestre</td>
-<td>Baja</td>
-<td>2026-10-25</td>
-<td>En observación</td>
-</tr>
-<tr>
-<td>004</td>
-<td>Max</td>
-<td>Perros</td>
-<td>Alta</td>
-<td>2026-10-28</td>
-<td>En tratamiento</td>
-</tr>
-</tbody>
-<tfoot>
-<tr>
-<td colspan="6">Total de casos registrados: 4</td>
-</tr>
-</tfoot>
-</table>
-</article>
-<article>
-<h3>Detalle del caso 001 - Firulais</h3>
-<figure>
-<img src="assets/img/firulais.jpg" alt="Perro rescatado llamado Firulais" width="300">
-<figcaption>Foto referencial del caso 001 - Firulais</figcaption>
-</figure>
-<p>Firulais fue encontrado en el parque central de Manta. Estaba deshidratado y con una herida en la pata. Actualmente recibe tratamiento en el refugio.</p>
-<ul>
-<li>Fecha: 2026-10-20</li>
-<li>Lugar: Parque Central, Manta</li>
-<li>Estado: En tratamiento</li>
-</ul>
-</article>
-</section>
+<main class="container">
+  <section class="card">
+    <h2>Rescates Registrados</h2>
+    <div class="tabla-responsive">
+      <table>
+        <thead><tr><th>Caso</th><th>Nombre</th><th>Categoría</th><th>Urgencia</th><th>Estado</th></tr></thead>
+        <tbody>
+          <tr><td>002</td><td>Michi</td><td>Gatos</td><td><span class="badge badge-baja">Baja</span></td><td><span class="badge badge-listo">Lista para adopción</span></td></tr>
+          <tr><td>003</td><td>Max</td><td>Perros</td><td><span class="badge badge-alta">Alta</span></td><td><span class="badge badge-tratamiento">En tratamiento</span></td></tr>
+          <tr><td>004</td><td>Kiwi</td><td>Fauna Silvestre</td><td><span class="badge badge-media">Media</span></td><td><span class="badge badge-tratamiento">En tratamiento</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1rem;"><a class="btn btn-primario" href="reportar.html">Reportar nuevo caso</a></p>
+  </section>
 </main>
-<footer>
-<p><a href="index.html">Volver a Inicio</a> | <a href="reportar.html">Reportar Nuevo Rescate</a></p>
-<p>&copy; 2026 Sistema de Rescate y Adopción</p>
-</footer>
+<footer><p>Contacto: rescate@manta.ec | Teléfono: 0987654321</p></footer>
 </body>
 </html>
